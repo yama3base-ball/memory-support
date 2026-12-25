@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>プライバシーポリシー | BaseMemory</title>
+<meta name="description" content="BaseMemory で扱う情報について">
+<style>
+/* 2026-12-20 見た目は案B（観戦チケットの色）：きなりの紙に茶色の字、見出しは深緑の二重線、Q と線は赤。上の見出しはふつうの形。
+   モック proposal_site-look_v1 の B。フォントは端末の字だけ（外から読み込まない） */
+:root{--bg:#EFE4CC;--paper2:#E6D8BA;--ink:#3A2A1C;--sub:#6E5A44;--red:#C8443A;--green:#1F4A33;--cream:#FBF3E2;
+  --body:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;color:var(--ink);font:15px/1.9 var(--body);
+  background-image:radial-gradient(rgba(58,42,28,.05) 1px,transparent 1px);background-size:5px 5px;
+  margin:0}
+.wrap{max-width:716px;margin:0 auto;padding:26px max(18px,env(safe-area-inset-right,0px)) 48px max(18px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:26px}
+header{display:flex;flex-direction:column;gap:6px;padding-bottom:16px;border-bottom:2px solid var(--red)}
+/* アプリのロゴの帯はいつも上に固定（下だけスクロール） */
+.appbar{position:sticky;top:0;z-index:10;padding:calc(20px + env(safe-area-inset-top,0px)) max(18px,env(safe-area-inset-right,0px)) 20px max(18px,env(safe-area-inset-left,0px));
+  background:radial-gradient(120% 140% at 50% 0%,#2A2119 0%,#16120E 70%);box-shadow:0 10px 20px -14px rgba(0,0,0,.8)}
+.brand{display:flex;align-items:center;gap:12px;max-width:680px;margin:0 auto;text-decoration:none;
+  font:800 28px/1 -apple-system,"SF Pro Display","SF Pro Text",system-ui,"Hiragino Sans",sans-serif;letter-spacing:.14em;color:#F6EFE1}
+.brand .mark{width:34px;height:34px;flex:none}
+h1{font:800 24px/1.4 var(--body);margin:2px 0 0;color:var(--ink)}
+.lead{margin:0;color:var(--sub);font-size:13.5px}
+main{display:flex;flex-direction:column;gap:26px}
+section{display:flex;flex-direction:column;gap:10px}
+h2{font:800 17px/1.5 var(--body);margin:0;color:var(--green);border-bottom:3px double var(--green);padding-bottom:3px;align-self:flex-start}
+p{margin:0}
+ul{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px}
+a{color:var(--green);text-underline-offset:3px;font-weight:700}
+a:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
+.svc{background:var(--paper2);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.svc h3{margin:0;font-size:15px}
+.svc p{font-size:14px;color:var(--sub)}
+.svc p.ink{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;align-self:flex-start;background:var(--green);color:var(--cream);
+  font:800 15px/1 var(--body);text-decoration:none;padding:15px 22px;border-radius:99px}
+.note{font-size:13px;color:var(--sub)}
+.qa{border-top:1px dashed rgba(58,42,28,.25);padding-top:12px;display:flex;flex-direction:column;gap:4px}
+.qa:first-of-type{border-top:0;padding-top:0}
+.qa h3{margin:0;font-size:15px;line-height:1.6}
+.qa h3::before{content:"Q. ";color:var(--red)}
+.qa p::before{content:"A. ";color:var(--sub);font-weight:700}
+footer{border-top:1px solid rgba(58,42,28,.2);padding-top:14px;font-size:12px;color:var(--sub);display:flex;flex-wrap:wrap;gap:6px 16px}
+footer a{color:var(--sub);font-weight:500}
+</style>
+</head>
+<body>
+<div class="appbar"><a class="brand" href="basememory-support.html"><svg class="mark" aria-hidden="true" viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="br0g" cx="34%" cy="28%" r="80%"><stop offset="0" stop-color="#FFFFFF"></stop><stop offset=".55" stop-color="#F2EDE2"></stop><stop offset=".88" stop-color="#C9BFAB"></stop><stop offset="1" stop-color="#A39985"></stop></radialGradient><clipPath id="br0c"><circle cx="50" cy="50" r="48.5"></circle></clipPath></defs><circle cx="50" cy="50" r="48.5" fill="url(#br0g)"></circle><g clip-path="url(#br0c)" fill="none" stroke-linecap="round" stroke-linejoin="round"><g><path d="M24 2 C46 30 46 70 24 98" stroke="rgba(170,35,35,.5)" stroke-width="1.6"></path><polyline points="22.76,9 28.69,8.66 31.57,3.48" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="26.66,15.4 32.59,15.69 36.01,10.83" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="29.85,22.11 35.72,23.01 39.61,18.53" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="32.31,29.07 38.06,30.56 42.39,26.5" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="34.05,36.21 39.62,38.27 44.34,34.66" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="35.07,43.48 40.4,46.08 45.45,42.96" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="35.35,50.81 40.4,53.92 45.74,51.32" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="34.91,58.13 39.62,61.73 45.19,59.68" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="33.73,65.39 38.06,69.44 43.81,67.96" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="31.82,72.52 35.72,76.99 41.58,76.1" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="29.18,79.46 32.59,84.31 38.52,84.03" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="25.8,86.15 28.69,91.34 34.61,91.67" stroke="#C9302C" stroke-width="3.2"></polyline></g><g><path d="M76 2 C54 30 54 70 76 98" stroke="rgba(170,35,35,.5)" stroke-width="1.6"></path><polyline points="68.43,3.48 71.31,8.66 77.24,9" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="63.99,10.83 67.41,15.69 73.34,15.4" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="60.39,18.53 64.28,23.01 70.15,22.11" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="57.61,26.5 61.94,30.56 67.69,29.07" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="55.66,34.66 60.38,38.27 65.95,36.21" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="54.55,42.96 59.6,46.08 64.93,43.48" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="54.26,51.32 59.6,53.92 64.65,50.81" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="54.81,59.68 60.38,61.73 65.09,58.13" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="56.19,67.96 61.94,69.44 66.27,65.39" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="58.42,76.1 64.28,76.99 68.18,72.52" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="61.48,84.03 67.41,84.31 70.82,79.46" stroke="#C9302C" stroke-width="3.2"></polyline><polyline points="65.39,91.67 71.31,91.34 74.2,86.15" stroke="#C9302C" stroke-width="3.2"></polyline></g></g><ellipse cx="36" cy="26" rx="15" ry="8" fill="rgba(255,255,255,.5)" transform="rotate(-25 36 26)"></ellipse></svg>BASEMEMORY</a></div>
+<div class="wrap">
+<header><h1>プライバシーポリシー</h1><p class="lead">BaseMemory で扱う情報について</p></header>
+<main>
+<section><p>BASE MEMORY開発者（以下「開発者」）は、iOSアプリ「BaseMemory」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。</p></section>
+<section><h2>1. 収集する情報</h2><p>本アプリは、利用者の氏名・メールアドレス・電話番号・位置情報などの個人情報を収集しません。アカウントの登録もありません。</p></section>
+<section><h2>2. 端末内に保存される情報</h2><p>選手の名前・生年月日・所属チーム、試合・練習・測定・日記・身長と体重の記録、動画、設定などのデータは、利用者の端末内にのみ保存され、開発者や第三者のサーバーには送信されません。</p><p>Plus の無料体験を始めた日を管理するため、その日付を端末のキーチェーンに保存します。この情報も端末の外には送信されません。</p></section>
+<section><h2>3. 写真ライブラリ</h2><p>利用者が選んだ動画を本アプリに取り込むとき、撮影日を読み取って記録の日付に使います。また、利用者が保存を選んだ動画を写真アプリに保存します。どちらも端末の中だけで行い、写真や動画を外部に送信することはありません。</p></section>
+<section><h2>4. 外部サービスの利用</h2><p>本アプリは次の外部サービスを利用します。</p>
+<div class="svc"><h3>RevenueCat（RevenueCat, Inc.）</h3><p class="ink">アプリ内課金（Plus）の購入状態の確認に利用します。購入履歴、アプリが自動で作る匿名のID、端末の種類やOSのバージョンなどが送信されます。氏名やメールアドレスは含まれません。</p><p><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat のプライバシーポリシー</a></p></div>
+<div class="svc"><h3>Apple（App Store・iCloud バックアップ）</h3><p class="ink">購入の手続きは Apple が行います。開発者が支払い情報を受け取ることはありません。設定で「iCloudにバックアップ」をオンにすると、本アプリの動画が iPhone の iCloud バックアップに含まれます。このバックアップは利用者の Apple ID で Apple が管理し、開発者が見ることはできません。</p></div></section>
+<section><h2>5. 広告・トラッキング</h2><p>本アプリは広告を表示しません。また、他社のアプリやウェブサイトをまたいで利用者の行動を追跡すること（トラッキング）も行いません。</p></section>
+<section><h2>6. バックアップ・引き継ぎのファイル</h2><p>バックアップや引き継ぎで書き出したファイルは、利用者自身が「ファイル」アプリやメッセージアプリなどに保存・共有するものです。開発者がファイルを受け取ることはありません。</p></section>
+<section><h2>7. お問い合わせで受け取る情報</h2><p>お問い合わせフォーム（Google フォーム）で送信されたメールアドレスやお問い合わせの内容は、お問い合わせへの回答のためにのみ利用し、それ以外の目的には使いません。</p></section>
+<section><h2>8. 子どもの利用</h2><p>本アプリは年齢を問わず利用できます。お子さまの名前や記録を入力した場合も、その情報は端末内にのみ保存され、開発者が収集することはありません。</p></section>
+<section><h2>9. ポリシーの変更</h2><p>本ポリシーは必要に応じて変更することがあります。変更した場合は、このページで公開します。</p></section>
+<section><h2>10. お問い合わせ</h2><p>本ポリシーに関するお問い合わせは、<a href="https://docs.google.com/forms/d/e/1FAIpQLSeY81V2PD8Oh-HJbwthmQLjh6QTZRp7RHxorVwo_7Ys6pk1ig/viewform" target="_blank" rel="noopener">お問い合わせフォーム</a>からお送りください。</p></section>
+<section><p class="note">制定日：2026年12月25日</p></section>
+</main>
+<footer><a href="basememory-support.html">サポート</a><a href="basememory-privacy.html">プライバシーポリシー</a><span>© 2026 BASE MEMORY開発者</span></footer>
+</div>
+</body>
+</html>
